@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pin": {
+      "type": "http",
+      "url": "https://mcp.pin.com/mcp"
+    }
+  }
+}

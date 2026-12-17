@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "pin": {
+      "type": "streamable-http",
+      "url": "https://mcp.pin.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.pin.com/authorize",
+            "tokenUrl": "https://mcp.pin.com/token",
+            "client": {
+              "mode": "dcr",
+              "registrationUrl": "https://mcp.pin.com/register"
+            }
+          }
+        }
+      }
+    }
+  }
+}

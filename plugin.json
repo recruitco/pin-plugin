@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pin",
+  "version": "0.1.0",
+  "description": "Find candidates for your jobs, review them, and run outreach with Pin, the AI recruiter.",
+  "author": {
+    "name": "Pin",
+    "url": "https://www.pin.com"
+  },
+  "homepage": "https://www.pin.com",
+  "repository": "https://github.com/recruitco/pin-plugin",
+  "license": "MIT",
+  "keywords": ["recruiting", "hiring", "sourcing", "candidates", "outreach", "ats"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Pin",
+        "shortDescription": "Find and reach candidates",
+        "longDescription": "Pin is an AI recruiter. Create a job from a title or a job post link, review the best-matching candidates one by one, and accept the ones you like to start personalized email and LinkedIn outreach. Check replies, pipeline numbers and team reports, and change a job's search or outreach settings, all from the chat. Requires a Pin account.",
+        "developerName": "Pin",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://www.pin.com",
+        "supportURL": "https://docs.pin.com",
+        "privacyPolicyURL": "https://www.pin.com/privacy",
+        "termsOfServiceURL": "https://www.pin.com/terms",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
